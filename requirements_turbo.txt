@@ -1,0 +1,14 @@
+# Hyper-Agent-Turbo Additional Dependencies
+# Add these to your existing requirements.txt
+
+# YAML parsing for microagents
+pyyaml>=6.0.1
+
+# Already in base requirements.txt:
+# tiktoken==0.8.0  (for token counting)
+# nest-asyncio==1.6.0  (for async support)
+
+# Optional but recommended for enhanced performance
+# redis>=5.0.0  (for distributed caching)
+# aioredis>=2.0.1  (async Redis client)
+
